@@ -27,9 +27,7 @@ Contributions to the project are welcomed. Any bugs, compatibility issues, sugge
 - [GitHub Pull requests](../pulls)
 - Direct message to the author - see below for contact information.
 
-Please note that there is a list of features deliberately left out of scope of this project - see [Features not supported](https://gpuopen-librariesandsdks.github.io/VulkanMemoryAllocator/html/general_considerations.html#general_considerations_features_not_supported) documentation section.
-
-VMA is a C++ library with C interface. Bindings or ports to different programming languages are welcomed as external projects.
+Please note that there is a list of features deliberately left out of scope of this project - see [Features not supported](https://gpuopen-librariesandsdks.github.io/VulkanMemoryAllocator/html/general_considerations.html#general_considerations_features_not_supported) documentation section. VMA is a C++ library with C interface. Bindings or ports to different programming languages are welcomed as external projects and are not going to be included into this repository.
 
 # Contact
 
