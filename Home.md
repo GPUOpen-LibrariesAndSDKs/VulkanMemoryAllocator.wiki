@@ -19,6 +19,18 @@ Continuous development happens in this GitHub repository, with incremental chang
 
 The library uses [Semantic Versioning](https://semver.org/) for version numbers. Releases with MINOR and not MAJOR version changed are backward-compatible, but they may include new members added to structures, so please consider API to be compatible on C language level not binary-compatible and always initialize your structures to zeros before using.
 
+# Contributions
+
+Contributions to the project are welcomed. Any bugs, compatibility issues, suggestions for improvement, new ideas, or just questions about the library can be submitted as:
+
+- [GitHub Issues](../issues)
+- [GitHub Pull requests](../pulls)
+- Direct message to the author - see below for contact information.
+
+Please note that there is a list of features deliberately left out of scope of this project - see [Features not supported](https://gpuopen-librariesandsdks.github.io/VulkanMemoryAllocator/html/general_considerations.html#general_considerations_features_not_supported) documentation section.
+
+VMA is a C++ library with C interface. Bindings or ports to different programming languages are welcomed as external projects.
+
 # Contact
 
 Adam Sawicki (Developer Technology Engineer, AMD)  
