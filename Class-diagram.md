@@ -65,7 +65,7 @@ Represents defragmentation context for a specific pool. Refers to `VmaBlockVecto
 
 ## VmaDefragmentationAlgorithm
 
-Abstract base class that represents specific defragmentation algorithm. Implementations must cooperate closely with `VmaBlockMetadata` of certain kind to update its data structure and contained allocations, but they don't need to move actual data, only return the list of required moves. Single object if this type is owned by each `VmaBlockVectorDefragmentationContext`.
+Abstract base class that represents specific defragmentation algorithm. Implementations must cooperate closely with `VmaBlockMetadata` of certain kind to update its data structure and contained allocations, but they don't need to move actual data, only return the list of required moves. Single object of this type is owned by each `VmaBlockVectorDefragmentationContext`.
 
 ## VmaDefragmentationAlgorithm_Generic
 
