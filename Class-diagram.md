@@ -38,7 +38,7 @@ Represents a single Vulkan memory block. It owns handle to `VkDeviceMemory`. It 
 
 ## VmaBlockMetadata
 
-A base, abstract class that represents data structure containing information about the allocations made out of a specific memory block and free space between them, along with algorithm for allocation and deallocation. Contains references to `VmaAllocation` objects. Single object if this class is owned by each `VmaDeviceMemoryBlock`.
+A base, abstract class that represents data structure containing information about the allocations made out of a specific memory block and free space between them, along with algorithm for allocation and deallocation. Contains references to `VmaAllocation` objects. Single object of this class is owned by each `VmaDeviceMemoryBlock`.
 
 ## VmaBlockMetadata_Generic
 
