@@ -1,4 +1,4 @@
-Welcome to the Vulkan Memory Allocator wiki! This wiki describes development and contribution process for the library. For technical documentation, see [Vulkan Memory Allocator documentation](https://gpuopen-librariesandsdks.github.io/VulkanMemoryAllocator/html/).
+Welcome to the Vulkan Memory Allocator Wiki! This Wiki describes development and contribution process for the library. For technical documentation, see [Vulkan Memory Allocator documentation](https://gpuopen-librariesandsdks.github.io/VulkanMemoryAllocator/html/).
 
 # Development model
 
@@ -32,5 +32,5 @@ Please note that there is a list of features deliberately left out of scope of t
 # Contact
 
 Adam Sawicki (Developer Technology Engineer, AMD)  
-E-mail: adam \<dot\> sawicki \<at\> amd \<dot\> com  
+E-mail: adam.sawicki@amd.com  
 Twitter: [@Reg__](https://twitter.com/Reg__)
